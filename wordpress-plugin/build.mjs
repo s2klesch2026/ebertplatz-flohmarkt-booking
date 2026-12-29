@@ -1,5 +1,6 @@
 // Baut assets/booking.js und assets/booking.css. Mit --zip entsteht zusätzlich die Plugin-ZIP.
 import { build } from "esbuild";
+import "./rough.mjs";
 import { copyFileSync, mkdirSync, rmSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 

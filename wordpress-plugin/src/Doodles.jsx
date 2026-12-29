@@ -1,7 +1,8 @@
 /** Kleine handgezeichnete Elemente. Reine Zierde, daher für Screenreader versteckt. */
-export const Squiggle = ({ children }) => (
-  <span class="squiggle">{children}
-    <svg viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7.5C10 2 17 2.500 24 6.500S39 11 47 6.500 62 2.200 70 6 86 10.800 94 6.200 110 3 118 6.500" /></svg>
+/** Marker-Strich: ungleich dick, mit rauer Kante. */
+export const Stroke = ({ children }) => (
+  <span class="stroke">{children}
+    <svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M1 5.600L4 3.800 11 4.200 19 3.300 31 3.700 38 2.900 52 3.300 61 2.700 74 3.200 83 2.500 97 3 109 2.300 121 2.900 134 2.200 143 2.800 158 2.100 169 2.600 181 1.900 192 2.500 198 3.300 199 5.200 194 6.600 186 6.200 175 7.300 163 6.900 151 7.800 140 7.200 128 8.300 113 7.900 102 8.800 88 8.200 76 9.100 63 8.500 49 9.300 36 8.700 24 9.500 13 8.800 5 9.200 2 7.800Z" /></svg>
   </span>
 );
 

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { api, recall, remember } from "./api.js";
-import { Flea, Squiggle } from "./Doodles.jsx";
+import { Flea, Stroke } from "./Doodles.jsx";
 import Map from "./Map.jsx";
 import { SECTIONS, byId, euro, shortEuro, stands, suggest } from "./stands.js";
 
@@ -109,7 +109,7 @@ function Header({ state: { event, demo, state }, picking }) {
     <header class="head">
       <div class="wrap">
         <p class="event">{event.name}</p>
-        <h2>{picking ? <>Such dir <Squiggle>deinen Platz</Squiggle> aus.</> : "Dein Platz auf dem Flohmarkt"}</h2>
+        <h2>{picking ? <>Such dir <Stroke>deinen Platz</Stroke> aus.</> : "Dein Platz auf dem Flohmarkt"}</h2>
         {event.date && <p class="when">{[event.date, event.time, event.place].filter(Boolean).join(" · ")}</p>}
         {demo && state === "open" && <p class="test">Testbetrieb: Es wird kein echtes Geld abgebucht.</p>}
       </div>
