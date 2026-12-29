@@ -1,0 +1,14 @@
+{
+  "name": "ebertplatz-flohmarkt-booking-plugin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "zip": "node build.mjs --zip"
+  },
+  "devDependencies": {
+    "@fontsource-variable/work-sans": "5.2.8",
+    "esbuild": "^0.25.0",
+    "preact": "^10.27.0"
+  }
+}
