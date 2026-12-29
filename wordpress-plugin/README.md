@@ -40,6 +40,7 @@ Demo, Test und Live haben getrennte Pläne. Testbuchungen belegen keine echten S
 npm install
 npm run build   # assets/
 npm run zip     # dist/ebertplatz-flohmarkt-booking.zip
+npm run preview # dist/flohmarkt-vorschau.html, zum Ausprobieren ohne WordPress
 ```
 
 Tests brauchen eine lokale Wegwerf-Installation auf `127.0.0.1:8088` mit aktivem Plugin, MariaDB und einem mu-plugin, das
